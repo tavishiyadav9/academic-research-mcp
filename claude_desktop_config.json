@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "academic-research": {
+      "command": "C:\\path\\to\\academic-research-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\academic-research-mcp\\src\\server.py"
+      ]
+    }
+  }
+}
